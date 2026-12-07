@@ -1,0 +1,68 @@
+{
+  "id": "professional-scouts-2",
+  "baseId": "professional-scouts",
+  "type": "technology",
+  "name": "Professional Scouts",
+  "pbgid": 2994860,
+  "attribName": "upgrade_scout_forester_sul_ha_tug",
+  "age": 2,
+  "civs": [
+    "tug"
+  ],
+  "description": "Scouts gain the ability to carry animal carcasses and +100% damage against wild animals.\nScouts move -55% slower while carrying and cannot pick up Boar. Deer slowly decay while being carried.",
+  "classes": [
+    "military_upgrade",
+    "scar_feudal_age_upgrade",
+    "scar_military_upgrade",
+    "scar_nontiered_upgrade",
+    "sultanate_ha_tug_upgrade"
+  ],
+  "displayClasses": [
+    "Hunting Technology"
+  ],
+  "unique": false,
+  "costs": {
+    "food": 0,
+    "wood": 180,
+    "stone": 0,
+    "gold": 360,
+    "total": 540,
+    "popcap": 0,
+    "time": 5
+  },
+  "producedBy": [
+    "worker-elephant"
+  ],
+  "icon": "https://data.aoe4world.com/images/technologies/professional-scouts-2.png",
+  "effects": [
+    {
+      "property": "huntCarryCapacity",
+      "select": {
+        "id": [
+          "scout"
+        ]
+      },
+      "effect": "change",
+      "value": 1,
+      "type": "passive"
+    },
+    {
+      "property": "rangedAttack",
+      "target": {
+        "class": [
+          [
+            "hunt"
+          ]
+        ]
+      },
+      "select": {
+        "id": [
+          "scout"
+        ]
+      },
+      "effect": "change",
+      "value": 2,
+      "type": "bonus"
+    }
+  ]
+}

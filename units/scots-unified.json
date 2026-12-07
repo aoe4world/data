@@ -165,7 +165,6 @@
         "annihilation_condition",
         "border_reiver_sco",
         "cavalry",
-        "cavalry_armored",
         "cavalry_pistol_anim",
         "find_non_siege_land_military",
         "formational",
@@ -200,7 +199,6 @@
             "annihilation_condition",
             "border_reiver_sco",
             "cavalry",
-            "cavalry_armored",
             "cavalry_pistol_anim",
             "find_non_siege_land_military",
             "formational",
@@ -302,7 +300,7 @@
           "armor": [
             {
               "type": "ranged",
-              "value": 4
+              "value": 3
             }
           ],
           "sight": {
@@ -567,19 +565,6 @@
                   "target": {
                     "class": [
                       [
-                        "cavalry"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                },
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
                         "worker"
                       ]
                     ]
@@ -618,39 +603,12 @@
                   "target": {
                     "class": [
                       [
-                        "cavalry"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                },
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
                         "worker"
                       ]
                     ]
                   },
                   "effect": "change",
                   "value": 4,
-                  "type": "passive"
-                },
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "infantry",
-                        "light"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
                   "type": "passive"
                 }
               ],
@@ -770,19 +728,6 @@
                   "target": {
                     "class": [
                       [
-                        "cavalry"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                },
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
                         "worker"
                       ]
                     ]
@@ -816,19 +761,6 @@
                 "max": 0.295
               },
               "modifiers": [
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "cavalry"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                },
                 {
                   "property": "meleeAttack",
                   "target": {
@@ -959,19 +891,6 @@
                   "target": {
                     "class": [
                       [
-                        "cavalry"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                },
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
                         "worker"
                       ]
                     ]
@@ -1005,19 +924,6 @@
                 "max": 0.295
               },
               "modifiers": [
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "cavalry"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                },
                 {
                   "property": "meleeAttack",
                   "target": {
@@ -1729,7 +1635,7 @@
               "speed": 0.125,
               "range": {
                 "min": 0,
-                "max": 2
+                "max": 1
               },
               "modifiers": [
                 {
@@ -2111,35 +2017,7 @@
                 "min": 0,
                 "max": 0.295
               },
-              "modifiers": [
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "cavalry"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                },
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "war",
-                        "elephant"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                }
-              ],
+              "modifiers": [],
               "durations": {
                 "aim": 0,
                 "windup": 0.5,
@@ -2311,35 +2189,7 @@
                 "min": 0,
                 "max": 0.295
               },
-              "modifiers": [
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "cavalry"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                },
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "war",
-                        "elephant"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                }
-              ],
+              "modifiers": [],
               "durations": {
                 "aim": 0,
                 "windup": 0.5,
@@ -2885,11 +2735,11 @@
           ],
           "unique": true,
           "costs": {
-            "food": 75,
+            "food": 70,
             "wood": 0,
             "stone": 0,
             "gold": 25,
-            "total": 100,
+            "total": 95,
             "popcap": 0,
             "time": 25
           },
@@ -3550,22 +3400,17 @@
       "classes": [
         "annihilation_condition",
         "carrier",
-        "find_non_siege_land_military",
         "formational",
         "human",
         "kirkman_sco",
-        "land_military",
         "military",
         "monk",
         "normal",
-        "xbox_support_quick_find",
-        "scar_age3",
-        "scar_monk",
-        "spawn_ignored_on_timeline"
+        "xbox_support_quick_find"
       ],
       "minAge": 2,
       "icon": "https://data.aoe4world.com/images/units/kirkman-2.png",
-      "description": "Support unit that can establish and gather from Fishponds. Can pick up Relics, convert enemy units, and capture Sacred Sites.\n+ Heals friendly units\n- Slow movement speed",
+      "description": "Support unit that can establish and gather from Fishponds. Can pick up Relics, convert enemy units, and capture Sacred Sites starting in the Castle Age (III).\n+ Heals friendly units\n- Slow movement speed",
       "variations": [
         {
           "id": "kirkman-2",
@@ -3578,15 +3423,13 @@
           "civs": [
             "sco"
           ],
-          "description": "Support unit that can establish and gather from Fishponds. Can pick up Relics, convert enemy units, and capture Sacred Sites.\n+ Heals friendly units\n- Slow movement speed",
+          "description": "Support unit that can establish and gather from Fishponds. Can pick up Relics, convert enemy units, and capture Sacred Sites starting in the Castle Age (III).\n+ Heals friendly units\n- Slow movement speed",
           "classes": [
             "annihilation_condition",
             "carrier",
-            "find_non_siege_land_military",
             "formational",
             "human",
             "kirkman_sco",
-            "land_military",
             "military",
             "monk",
             "normal",
@@ -3597,10 +3440,10 @@
           ],
           "unique": false,
           "costs": {
-            "food": 0,
+            "food": 50,
             "wood": 0,
             "stone": 0,
-            "gold": 150,
+            "gold": 100,
             "total": 150,
             "popcap": 1,
             "time": 30
@@ -3626,77 +3469,6 @@
           "movement": {
             "speed": 1.125
           }
-        },
-        {
-          "id": "kirkman-3",
-          "baseId": "kirkman",
-          "type": "unit",
-          "name": "Kirkman",
-          "pbgid": 9007715,
-          "attribName": "unit_monk_3_free_sco",
-          "age": 3,
-          "civs": [
-            "sco"
-          ],
-          "description": "Support unit with no combat capability. Can pick up Relics, convert enemy units, and capture Sacred Sites.\n+ Heals friendly units\n- Slow movement speed",
-          "classes": [
-            "military",
-            "monk",
-            "scar_age3",
-            "scar_monk",
-            "spawn_ignored_on_timeline"
-          ],
-          "displayClasses": [
-            "Religious"
-          ],
-          "unique": false,
-          "costs": {
-            "food": 0,
-            "wood": 0,
-            "stone": 0,
-            "gold": 0,
-            "total": 0,
-            "popcap": 0,
-            "time": 2
-          },
-          "producedBy": [
-            "mustering-hall"
-          ],
-          "icon": "https://data.aoe4world.com/images/units/kirkman-3.png",
-          "weapons": [],
-          "armor": [],
-          "sight": {
-            "inner_height": 0,
-            "inner_radius": 0,
-            "outer_height": 0,
-            "outer_radius": 0,
-            "base": 0,
-            "line": 0,
-            "height": 0
-          },
-          "movement": {
-            "speed": null
-          },
-          "recruits": [
-            {
-              "item": "units/kirkman",
-              "count": 1
-            }
-          ],
-          "productionVariations": [
-            {
-              "venue": "mustering-hall",
-              "costs": {
-                "food": 0,
-                "wood": 0,
-                "gold": 0,
-                "stone": 0,
-                "time": 2,
-                "popcap": 0,
-                "total": 0
-              }
-            }
-          ]
         }
       ]
     },
@@ -4065,35 +3837,7 @@
                 "min": 0,
                 "max": 0.295
               },
-              "modifiers": [
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "cavalry"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                },
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "war",
-                        "elephant"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                }
-              ],
+              "modifiers": [],
               "durations": {
                 "aim": 0,
                 "windup": 0.5,
@@ -4264,35 +4008,7 @@
                 "min": 0,
                 "max": 0.295
               },
-              "modifiers": [
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "cavalry"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                },
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "war",
-                        "elephant"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                }
-              ],
+              "modifiers": [],
               "durations": {
                 "aim": 0,
                 "windup": 0.5,
@@ -4463,35 +4179,7 @@
                 "min": 0,
                 "max": 0.295
               },
-              "modifiers": [
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "cavalry"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                },
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "war",
-                        "elephant"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                }
-              ],
+              "modifiers": [],
               "durations": {
                 "aim": 0,
                 "windup": 0.5,
@@ -6100,7 +5788,8 @@
         "military",
         "musket_anim",
         "ranged",
-        "ranged_infantry"
+        "ranged_infantry",
+        "tacksman_sco"
       ],
       "minAge": 4,
       "icon": "https://data.aoe4world.com/images/units/tacksman-4.png",
@@ -6131,7 +5820,8 @@
             "military",
             "musket_anim",
             "ranged",
-            "ranged_infantry"
+            "ranged_infantry",
+            "tacksman_sco"
           ],
           "displayClasses": [
             "Medium Gunpowder Infantry",

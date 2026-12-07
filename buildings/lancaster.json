@@ -83,7 +83,7 @@
       "civs": [
         "hl"
       ],
-      "description": "Produces ranged infantry units.",
+      "description": "Produces ranged units.",
       "classes": [
         "archery_range",
         "building",
@@ -856,7 +856,7 @@
       "civs": [
         "hl"
       ],
-      "description": "Defensive Landmark that can do a one-time muster of units in each Age. The cost of mustering units is reduced by 50 resources per Manor.\nGrants all Manors +500 health and an arrowslit emplacement.",
+      "description": "Defensive Landmark that can do a one-time muster of units in each Age. The cost of mustering units is reduced by 50 resources per Manor.\nGrants all Manors +500 health, an arrowslit emplacement, and up to 5 Villagers can garrison in Manors.",
       "classes": [
         "age1_landmark2",
         "audio_production_landmark",
@@ -865,7 +865,6 @@
         "landmark",
         "select_special_building",
         "siegeable",
-        "town_bell_target",
         "town_center_or_landmark",
         "wonder",
         "wonder_dark_age"
@@ -897,7 +896,7 @@
           "speed": 1.25,
           "range": {
             "min": 0,
-            "max": 8
+            "max": 7
           },
           "modifiers": [
             {
@@ -936,7 +935,7 @@
           "speed": 3.875,
           "range": {
             "min": 0,
-            "max": 8
+            "max": 7
           },
           "modifiers": [
             {
@@ -975,7 +974,7 @@
           "speed": 3.875,
           "range": {
             "min": 0,
-            "max": 8
+            "max": 7
           },
           "modifiers": [
             {
@@ -1014,7 +1013,7 @@
           "speed": 3.875,
           "range": {
             "min": 0,
-            "max": 8
+            "max": 7
           },
           "modifiers": [
             {
@@ -1053,7 +1052,7 @@
           "speed": 3.875,
           "range": {
             "min": 0,
-            "max": 8
+            "max": 7
           },
           "modifiers": [
             {
@@ -1092,7 +1091,7 @@
           "speed": 3.875,
           "range": {
             "min": 0,
-            "max": 8
+            "max": 7
           },
           "modifiers": [
             {
@@ -1131,7 +1130,7 @@
           "speed": 3.875,
           "range": {
             "min": 0,
-            "max": 8
+            "max": 7
           },
           "modifiers": [
             {
@@ -1170,7 +1169,7 @@
           "speed": 3.875,
           "range": {
             "min": 0,
-            "max": 8
+            "max": 7
           },
           "modifiers": [
             {
@@ -1209,7 +1208,7 @@
           "speed": 3.875,
           "range": {
             "min": 0,
-            "max": 8
+            "max": 7
           },
           "modifiers": [
             {
@@ -1255,16 +1254,6 @@
         "base": 41,
         "line": 41,
         "height": 8
-      },
-      "garrison": {
-        "capacity": 8,
-        "classes": [
-          "infantry",
-          "infantry ranged",
-          "villager",
-          "monk",
-          "cavalry"
-        ]
       },
       "influences": []
     },
@@ -1342,7 +1331,8 @@
         "house",
         "manor",
         "resource_drop_off",
-        "siegeable"
+        "siegeable",
+        "town_bell_target"
       ],
       "displayClasses": [
         "Population Building"
@@ -1367,11 +1357,11 @@
           "id": "bow",
           "name": "Bow",
           "type": "ranged",
-          "damage": 8,
-          "speed": 3.625,
+          "damage": 10,
+          "speed": 2.5,
           "range": {
             "min": 0,
-            "max": 6
+            "max": 7
           },
           "modifiers": [
             {
@@ -1394,7 +1384,7 @@
             "windup": 0.5,
             "attack": 0.125,
             "winddown": 0,
-            "reload": 3,
+            "reload": 1.875,
             "setup": 0,
             "teardown": 0,
             "cooldown": 0
@@ -1417,6 +1407,12 @@
         "base": 15,
         "line": 15,
         "height": 8
+      },
+      "garrison": {
+        "capacity": 5,
+        "classes": [
+          "villager"
+        ]
       },
       "influences": []
     },
@@ -1901,7 +1897,7 @@
       "civs": [
         "hl"
       ],
-      "description": "Produces cavalry military units.",
+      "description": "Produces melee cavalry units.",
       "classes": [
         "building",
         "military_only_production",
@@ -2070,7 +2066,7 @@
       "civs": [
         "hl"
       ],
-      "description": "Heavy defensive tower that fires a springald. Must be built on a Stone Wall segment.\nInfantry can use the tower to access the top of the walls.",
+      "description": "Heavy defensive tower that fires a springald and detects units stealth or disguises. Must be built on a Stone Wall segment.\nInfantry can use the tower to access the top of the walls.",
       "classes": [
         "building",
         "defensive_structure",

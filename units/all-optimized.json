@@ -2690,8 +2690,7 @@
                     "class": [
                       [
                         "light",
-                        "gunpowder",
-                        "infantry"
+                        "gunpowder"
                       ]
                     ]
                   },
@@ -2755,8 +2754,7 @@
                     "class": [
                       [
                         "light",
-                        "gunpowder",
-                        "infantry"
+                        "gunpowder"
                       ]
                     ]
                   },
@@ -2820,8 +2818,7 @@
                     "class": [
                       [
                         "light",
-                        "gunpowder",
-                        "infantry"
+                        "gunpowder"
                       ]
                     ]
                   },
@@ -2959,9 +2956,11 @@
             "camel_rider",
             "cavalry",
             "cavalry_light",
+            "find_non_siege_land_military",
             "formational",
             "human",
             "included_by_military_hotkeys",
+            "land_military",
             "mameluke",
             "melee",
             "mercenary_byz",
@@ -4009,6 +4008,20 @@
             "council-hall",
             "keep",
             "the-white-tower"
+          ],
+          "productionVariations": [
+            {
+              "venue": "council-hall",
+              "costs": {
+                "food": 72,
+                "wood": 0,
+                "gold": 36,
+                "stone": 0,
+                "time": 22.5,
+                "popcap": 1,
+                "total": 108
+              }
+            }
           ]
         },
         {
@@ -4571,6 +4584,20 @@
             "council-hall",
             "keep",
             "the-white-tower"
+          ],
+          "productionVariations": [
+            {
+              "venue": "council-hall",
+              "costs": {
+                "food": 72,
+                "wood": 0,
+                "gold": 36,
+                "stone": 0,
+                "time": 22.5,
+                "popcap": 1,
+                "total": 108
+              }
+            }
           ]
         },
         {
@@ -5433,7 +5460,7 @@
           "speed": 0.125,
           "range": {
             "min": 0,
-            "max": 2
+            "max": 1
           },
           "modifiers": [
             {
@@ -6405,6 +6432,20 @@
             "council-hall",
             "keep",
             "the-white-tower"
+          ],
+          "productionVariations": [
+            {
+              "venue": "council-hall",
+              "costs": {
+                "food": 108,
+                "wood": 0,
+                "gold": 108,
+                "stone": 0,
+                "time": 35,
+                "popcap": 1,
+                "total": 216
+              }
+            }
           ]
         },
         {
@@ -8475,10 +8516,8 @@
       "classes": [
         "annihilation_condition",
         "carrier",
-        "find_non_siege_land_military",
         "formational",
         "human",
-        "land_military",
         "military",
         "monk",
         "normal",
@@ -21092,7 +21131,6 @@
       "classes": [
         "annihilation_condition",
         "bombard_wheeled",
-        "find_non_siege_land_military",
         "formational",
         "gunpowder",
         "included_by_military_hotkeys",
@@ -21141,17 +21179,6 @@
           "attribName": "unit_cannon_4_fre_ha_01",
           "civs": [
             "je"
-          ],
-          "classes": [
-            "annihilation_condition",
-            "bombard_wheeled",
-            "formational",
-            "gunpowder",
-            "included_by_military_hotkeys",
-            "land_military",
-            "military",
-            "siege",
-            "siege_range"
           ],
           "unique": true,
           "producedBy": [
@@ -21418,19 +21445,6 @@
           "attribName": "unit_naval_combat_warship_4_fre_ha_01",
           "civs": [
             "je"
-          ],
-          "classes": [
-            "annihilation_condition",
-            "gunpowder",
-            "massive",
-            "military",
-            "naval_broadside",
-            "naval_unit",
-            "naval_warship",
-            "naval_western",
-            "ranged",
-            "ship",
-            "siegeable"
           ]
         },
         {
@@ -22269,7 +22283,7 @@
           "speed": 0.125,
           "range": {
             "min": 0,
-            "max": 2
+            "max": 1
           },
           "modifiers": [
             {
@@ -22868,7 +22882,7 @@
               "id": "grenade",
               "name": "Grenade",
               "type": "siege",
-              "damage": 10,
+              "damage": 11,
               "speed": 1.625,
               "range": {
                 "min": 0,
@@ -22916,7 +22930,7 @@
               "id": "grenade",
               "name": "Grenade",
               "type": "siege",
-              "damage": 12,
+              "damage": 13,
               "speed": 1.625,
               "range": {
                 "min": 0,
@@ -22974,12 +22988,15 @@
         "cavalry",
         "cavalry_archer",
         "druzhina",
+        "find_non_siege_land_military",
         "formational",
         "horse",
         "human",
         "included_by_military_hotkeys",
+        "land_military",
         "mercenary_byz",
         "military",
+        "military_cavalry",
         "ranged"
       ],
       "minAge": 3,
@@ -23147,23 +23164,6 @@
         "horse-archer-4": {
           "name": "Elite Horse Archer",
           "age": 4,
-          "classes": [
-            "annihilation_condition",
-            "archer",
-            "cavalry",
-            "cavalry_archer",
-            "druzhina",
-            "find_non_siege_land_military",
-            "formational",
-            "horse",
-            "human",
-            "included_by_military_hotkeys",
-            "land_military",
-            "mercenary_byz",
-            "military",
-            "military_cavalry",
-            "ranged"
-          ],
           "icon": "https://data.aoe4world.com/images/units/horse-archer-4.png",
           "hitpoints": 100,
           "weapons": [
@@ -24643,6 +24643,7 @@
         "included_by_military_hotkeys",
         "infantry",
         "infantry_light",
+        "land_military",
         "landsknecht",
         "light_melee_infantry",
         "melee",
@@ -24674,10 +24675,12 @@
           "classes": [
             "annihilation_condition",
             "armored",
+            "find_non_siege_land_military",
             "formational",
             "human",
             "included_by_military_hotkeys",
             "infantry",
+            "land_military",
             "landsknecht",
             "light_melee_infantry",
             "melee",
@@ -24719,10 +24722,12 @@
           "classes": [
             "annihilation_condition",
             "armored",
+            "find_non_siege_land_military",
             "formational",
             "human",
             "included_by_military_hotkeys",
             "infantry",
+            "land_military",
             "landsknecht",
             "light_melee_infantry",
             "melee",
@@ -25421,10 +25426,12 @@
       "classes": [
         "annihilation_condition",
         "archer",
+        "find_non_siege_land_military",
         "formational",
         "human",
         "included_by_military_hotkeys",
         "infantry",
+        "land_military",
         "longbow",
         "mercenary_byz",
         "military",
@@ -25487,13 +25494,13 @@
             {
               "venue": "council-hall",
               "costs": {
-                "food": 38,
-                "wood": 47.5,
+                "food": 36,
+                "wood": 45,
                 "gold": 0,
                 "stone": 0,
                 "time": 15,
                 "popcap": 1,
-                "total": 85.5
+                "total": 81
               }
             }
           ]
@@ -25550,13 +25557,13 @@
             {
               "venue": "council-hall",
               "costs": {
-                "food": 38,
-                "wood": 47.5,
+                "food": 36,
+                "wood": 45,
                 "gold": 0,
                 "stone": 0,
                 "time": 15,
                 "popcap": 1,
-                "total": 85.5
+                "total": 81
               }
             }
           ]
@@ -25613,13 +25620,13 @@
             {
               "venue": "council-hall",
               "costs": {
-                "food": 38,
-                "wood": 47.5,
+                "food": 36,
+                "wood": 45,
                 "gold": 0,
                 "stone": 0,
                 "time": 15,
                 "popcap": 1,
-                "total": 85.5
+                "total": 81
               }
             }
           ]
@@ -26055,20 +26062,6 @@
       "shared": {
         "mangudai-2": {
           "name": "Mangudai",
-          "classes": [
-            "annihilation_condition",
-            "archer",
-            "cavalry",
-            "cavalry_archer",
-            "formational",
-            "horse",
-            "human",
-            "included_by_military_hotkeys",
-            "mangudai",
-            "mercenary_byz",
-            "military",
-            "ranged"
-          ],
           "weapons": [
             {
               "id": "bow",
@@ -26192,10 +26185,8 @@
       "classes": [
         "annihilation_condition",
         "carrier",
-        "find_non_siege_land_military",
         "formational",
         "human",
-        "land_military",
         "military",
         "monk",
         "normal",
@@ -26573,21 +26564,6 @@
       "shared": {
         "musofadi-warrior-2": {
           "name": "Musofadi Warrior",
-          "classes": [
-            "annihilation_condition",
-            "formational",
-            "human",
-            "included_by_military_hotkeys",
-            "infantry",
-            "light_melee_infantry",
-            "melee",
-            "melee_infantry",
-            "mercenary_byz",
-            "military",
-            "musofadi_stealth",
-            "musofadi_warrior",
-            "torch_thrower"
-          ],
           "weapons": [
             {
               "id": "khanda",
@@ -27985,10 +27961,12 @@
         "annihilation_condition",
         "cavalry",
         "cavalry_light",
+        "find_non_siege_land_military",
         "formational",
         "horse",
         "human",
         "included_by_military_hotkeys",
+        "land_military",
         "melee",
         "mercenary_byz",
         "military",
@@ -28502,12 +28480,14 @@
       ],
       "classes": [
         "annihilation_condition",
+        "find_non_siege_land_military",
         "formational",
         "gunpowder",
         "handcannon",
         "human",
         "included_by_military_hotkeys",
         "infantry",
+        "land_military",
         "mercenary_byz",
         "military",
         "ranged",
@@ -28829,8 +28809,10 @@
             "dynamic_root_tower_elephant",
             "elephant",
             "elephant_archer",
+            "find_non_siege_land_military",
             "formational",
             "included_by_military_hotkeys",
+            "land_military",
             "melee",
             "mercenary_byz",
             "military",
@@ -30555,10 +30537,12 @@
             "annihilation_condition",
             "crossbowman",
             "dynasty_unit",
+            "find_non_siege_land_military",
             "formational",
             "human",
             "included_by_military_hotkeys",
             "infantry",
+            "land_military",
             "mercenary_byz",
             "military",
             "ranged",
@@ -31907,7 +31891,7 @@
           "speed": 0.125,
           "range": {
             "min": 0,
-            "max": 2
+            "max": 1
           },
           "modifiers": [
             {
@@ -32366,13 +32350,13 @@
         {
           "venue": "imperial-academy",
           "costs": {
-            "food": 70,
+            "food": 85,
             "wood": 0,
-            "gold": 35,
+            "gold": 42.5,
             "stone": 0,
             "time": 20,
             "popcap": 1,
-            "total": 105
+            "total": 127.5
           }
         }
       ],
@@ -33673,35 +33657,7 @@
                 "min": 0,
                 "max": 0.295
               },
-              "modifiers": [
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "cavalry"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                },
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "war",
-                        "elephant"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                }
-              ],
+              "modifiers": [],
               "durations": {
                 "aim": 0,
                 "windup": 0.5,
@@ -34456,35 +34412,7 @@
                 "min": 0,
                 "max": 0.295
               },
-              "modifiers": [
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "cavalry"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                },
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "war",
-                        "elephant"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                }
-              ],
+              "modifiers": [],
               "durations": {
                 "aim": 0,
                 "windup": 0.5,
@@ -35297,35 +35225,7 @@
                 "min": 0,
                 "max": 0.295
               },
-              "modifiers": [
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "cavalry"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                },
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "war",
-                        "elephant"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                }
-              ],
+              "modifiers": [],
               "durations": {
                 "aim": 0,
                 "windup": 0.5,
@@ -35812,10 +35712,8 @@
       "classes": [
         "annihilation_condition",
         "carrier",
-        "find_non_siege_land_military",
         "formational",
         "human",
-        "land_military",
         "military",
         "monk",
         "normal",
@@ -35840,10 +35738,8 @@
           "classes": [
             "annihilation_condition",
             "carrier",
-            "find_non_siege_land_military",
             "formational",
             "human",
-            "land_military",
             "military",
             "monk",
             "normal",
@@ -38006,10 +37902,10 @@
           "classes": [
             "annihilation_condition",
             "gunpowder",
-            "included_by_military_hotkeys",
             "massive",
             "military",
             "naval_galleass",
+            "naval_military",
             "naval_unit",
             "ranged",
             "ship",
@@ -38097,7 +37993,6 @@
       "classes": [
         "annihilation_condition",
         "bombard_wheeled",
-        "find_non_siege_land_military",
         "formational",
         "gunpowder",
         "included_by_military_hotkeys",
@@ -38125,18 +38020,6 @@
           "attribName": "unit_cannon_4_royal_fre_ha_01",
           "civs": [
             "je"
-          ],
-          "classes": [
-            "annihilation_condition",
-            "bombard_wheeled",
-            "formational",
-            "gunpowder",
-            "included_by_military_hotkeys",
-            "land_military",
-            "military",
-            "royal_artillery",
-            "siege",
-            "siege_range"
           ]
         }
       ],
@@ -39693,10 +39576,8 @@
       "classes": [
         "annihilation_condition",
         "carrier",
-        "find_non_siege_land_military",
         "formational",
         "human",
-        "land_military",
         "military",
         "monk",
         "normal",
@@ -40483,10 +40364,8 @@
         "annihilation_condition",
         "can_inspire",
         "carrier",
-        "find_non_siege_land_military",
         "formational",
         "human",
-        "land_military",
         "military",
         "monk",
         "normal",
@@ -41100,7 +40979,7 @@
               "id": "dagger",
               "name": "Dagger",
               "type": "ranged",
-              "damage": 22,
+              "damage": 21,
               "speed": 1.25,
               "range": {
                 "min": 2.5,
@@ -42400,7 +42279,7 @@
       "producedBy": [
         "dock"
       ],
-      "hitpoints": 650,
+      "hitpoints": 700,
       "weapons": [
         {
           "id": "rocket",
@@ -42476,10 +42355,8 @@
         "annihilation_condition",
         "buddhist_monk_jpn",
         "carrier",
-        "find_non_siege_land_military",
         "formational",
         "human",
-        "land_military",
         "military",
         "monk",
         "normal",
@@ -42505,10 +42382,8 @@
             "annihilation_condition",
             "buddhist_monk_jpn",
             "carrier",
-            "find_non_siege_land_military",
             "formational",
             "human",
-            "land_military",
             "military",
             "monk",
             "normal",
@@ -44788,10 +44663,8 @@
       "classes": [
         "annihilation_condition",
         "carrier",
-        "find_non_siege_land_military",
         "formational",
         "human",
-        "land_military",
         "military",
         "monk",
         "normal",
@@ -44816,10 +44689,8 @@
           "classes": [
             "annihilation_condition",
             "carrier",
-            "find_non_siege_land_military",
             "formational",
             "human",
-            "land_military",
             "military",
             "monk",
             "normal",
@@ -49075,8 +48946,7 @@
                     "class": [
                       [
                         "light",
-                        "gunpowder",
-                        "infantry"
+                        "gunpowder"
                       ]
                     ]
                   },
@@ -49323,11 +49193,11 @@
           ],
           "unique": true,
           "costs": {
-            "food": 65,
+            "food": 70,
             "wood": 0,
             "stone": 0,
             "gold": 50,
-            "total": 115,
+            "total": 120,
             "popcap": 1,
             "time": 35
           },
@@ -60512,7 +60382,7 @@
                     ]
                   },
                   "effect": "change",
-                  "value": 40,
+                  "value": 20,
                   "type": "passive"
                 }
               ],
@@ -60617,7 +60487,7 @@
                     ]
                   },
                   "effect": "change",
-                  "value": 40,
+                  "value": 24,
                   "type": "passive"
                 }
               ],
@@ -60722,7 +60592,7 @@
                     ]
                   },
                   "effect": "change",
-                  "value": 24,
+                  "value": 28,
                   "type": "passive"
                 }
               ],
@@ -60827,7 +60697,7 @@
                     ]
                   },
                   "effect": "change",
-                  "value": 28,
+                  "value": 34,
                   "type": "passive"
                 }
               ],
@@ -61867,18 +61737,18 @@
             "food": 100,
             "wood": 0,
             "stone": 0,
-            "gold": 80,
+            "gold": 60,
             "vizier": 0,
-            "total": 180,
+            "total": 160,
             "popcap": 1,
-            "time": 28
+            "time": 25
           },
           "producedBy": [
             "military-school",
             "stable"
           ],
           "icon": "https://data.aoe4world.com/images/units/mehter-2.png",
-          "hitpoints": 160,
+          "hitpoints": 180,
           "weapons": [
             {
               "id": "bow",
@@ -61927,7 +61797,7 @@
                 "gold": 0,
                 "stone": 0,
                 "vizier": 0,
-                "time": 28,
+                "time": 25,
                 "popcap": 1,
                 "total": 0
               }
@@ -62174,7 +62044,7 @@
               "speed": 0.125,
               "range": {
                 "min": 0,
-                "max": 2
+                "max": 1
               },
               "modifiers": [
                 {
@@ -62963,7 +62833,6 @@
         "annihilation_condition",
         "border_reiver_sco",
         "cavalry",
-        "cavalry_armored",
         "cavalry_pistol_anim",
         "find_non_siege_land_military",
         "formational",
@@ -62998,7 +62867,6 @@
             "annihilation_condition",
             "border_reiver_sco",
             "cavalry",
-            "cavalry_armored",
             "cavalry_pistol_anim",
             "find_non_siege_land_military",
             "formational",
@@ -63100,7 +62968,7 @@
           "armor": [
             {
               "type": "ranged",
-              "value": 4
+              "value": 3
             }
           ],
           "sight": {
@@ -63223,19 +63091,6 @@
                   "target": {
                     "class": [
                       [
-                        "cavalry"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                },
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
                         "worker"
                       ]
                     ]
@@ -63274,39 +63129,12 @@
                   "target": {
                     "class": [
                       [
-                        "cavalry"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                },
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
                         "worker"
                       ]
                     ]
                   },
                   "effect": "change",
                   "value": 4,
-                  "type": "passive"
-                },
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "infantry",
-                        "light"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
                   "type": "passive"
                 }
               ],
@@ -63373,19 +63201,6 @@
                   "target": {
                     "class": [
                       [
-                        "cavalry"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                },
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
                         "worker"
                       ]
                     ]
@@ -63419,19 +63234,6 @@
                 "max": 0.295
               },
               "modifiers": [
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "cavalry"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                },
                 {
                   "property": "meleeAttack",
                   "target": {
@@ -63509,19 +63311,6 @@
                   "target": {
                     "class": [
                       [
-                        "cavalry"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                },
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
                         "worker"
                       ]
                     ]
@@ -63555,19 +63344,6 @@
                 "max": 0.295
               },
               "modifiers": [
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "cavalry"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                },
                 {
                   "property": "meleeAttack",
                   "target": {
@@ -63715,35 +63491,7 @@
                 "min": 0,
                 "max": 0.295
               },
-              "modifiers": [
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "cavalry"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                },
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "war",
-                        "elephant"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                }
-              ],
+              "modifiers": [],
               "durations": {
                 "aim": 0,
                 "windup": 0.5,
@@ -63862,35 +63610,7 @@
                 "min": 0,
                 "max": 0.295
               },
-              "modifiers": [
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "cavalry"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                },
-                {
-                  "property": "meleeAttack",
-                  "target": {
-                    "class": [
-                      [
-                        "war",
-                        "elephant"
-                      ]
-                    ]
-                  },
-                  "effect": "change",
-                  "value": 0,
-                  "type": "passive"
-                }
-              ],
+              "modifiers": [],
               "durations": {
                 "aim": 0,
                 "windup": 0.5,
@@ -64317,11 +64037,11 @@
           ],
           "unique": true,
           "costs": {
-            "food": 75,
+            "food": 70,
             "wood": 0,
             "stone": 0,
             "gold": 25,
-            "total": 100,
+            "total": 95,
             "popcap": 0,
             "time": 25
           },
@@ -64363,11 +64083,9 @@
       "classes": [
         "annihilation_condition",
         "carrier",
-        "find_non_siege_land_military",
         "formational",
         "human",
         "kirkman_sco",
-        "land_military",
         "military",
         "monk",
         "normal",
@@ -64375,122 +64093,68 @@
       ],
       "minAge": 2,
       "icon": "https://data.aoe4world.com/images/units/kirkman-2.png",
-      "description": "Support unit that can establish and gather from Fishponds. Can pick up Relics, convert enemy units, and capture Sacred Sites.\n+ Heals friendly units\n- Slow movement speed",
+      "description": "Support unit that can establish and gather from Fishponds. Can pick up Relics, convert enemy units, and capture Sacred Sites starting in the Castle Age (III).\n+ Heals friendly units\n- Slow movement speed",
       "variations": [
         {
           "id": "kirkman-2",
+          "baseId": "kirkman",
+          "type": "unit",
+          "name": "Kirkman",
           "pbgid": 5210201,
           "attribName": "unit_monk_3_sco",
+          "age": 2,
           "civs": [
             "sco"
-          ]
-        },
-        {
-          "id": "kirkman-3",
-          "pbgid": 9007715,
-          "attribName": "unit_monk_3_free_sco",
-          "civs": [
-            "sco"
-          ]
-        }
-      ],
-      "baseId": "kirkman",
-      "age": 2,
-      "costs": {
-        "food": 0,
-        "wood": 0,
-        "stone": 0,
-        "gold": 150,
-        "total": 150,
-        "popcap": 1,
-        "time": 30
-      },
-      "producedBy": [
-        "monastery",
-        "mustering-hall",
-        "stone-of-destiny"
-      ],
-      "hitpoints": 90,
-      "sight": {
-        "inner_height": 10,
-        "inner_radius": 15,
-        "outer_height": -15,
-        "outer_radius": 30,
-        "base": 21,
-        "line": 30,
-        "height": 10
-      },
-      "movement": {
-        "speed": 1.125
-      },
-      "shared": {
-        "kirkman-2": {
-          "name": "Kirkman",
-          "weapons": [],
-          "armor": [],
-          "id": "kirkman-2"
-        },
-        "kirkman-3": {
-          "name": "Kirkman",
-          "age": 3,
-          "description": "Support unit with no combat capability. Can pick up Relics, convert enemy units, and capture Sacred Sites.\n+ Heals friendly units\n- Slow movement speed",
+          ],
+          "description": "Support unit that can establish and gather from Fishponds. Can pick up Relics, convert enemy units, and capture Sacred Sites starting in the Castle Age (III).\n+ Heals friendly units\n- Slow movement speed",
           "classes": [
+            "annihilation_condition",
+            "carrier",
+            "formational",
+            "human",
+            "kirkman_sco",
             "military",
             "monk",
-            "scar_age3",
-            "scar_monk",
-            "spawn_ignored_on_timeline"
+            "normal",
+            "xbox_support_quick_find"
           ],
+          "displayClasses": [
+            "Religious"
+          ],
+          "unique": false,
           "costs": {
-            "food": 0,
+            "food": 50,
             "wood": 0,
             "stone": 0,
-            "gold": 0,
-            "total": 0,
-            "popcap": 0,
-            "time": 2
+            "gold": 100,
+            "total": 150,
+            "popcap": 1,
+            "time": 30
           },
           "producedBy": [
-            "mustering-hall"
+            "monastery",
+            "mustering-hall",
+            "stone-of-destiny"
           ],
-          "icon": "https://data.aoe4world.com/images/units/kirkman-3.png",
+          "icon": "https://data.aoe4world.com/images/units/kirkman-2.png",
+          "hitpoints": 90,
           "weapons": [],
           "armor": [],
           "sight": {
-            "inner_height": 0,
-            "inner_radius": 0,
-            "outer_height": 0,
-            "outer_radius": 0,
-            "base": 0,
-            "line": 0,
-            "height": 0
+            "inner_height": 10,
+            "inner_radius": 15,
+            "outer_height": -15,
+            "outer_radius": 30,
+            "base": 21,
+            "line": 30,
+            "height": 10
           },
           "movement": {
-            "speed": null
-          },
-          "recruits": [
-            {
-              "item": "units/kirkman",
-              "count": 1
-            }
-          ],
-          "productionVariations": [
-            {
-              "venue": "mustering-hall",
-              "costs": {
-                "food": 0,
-                "wood": 0,
-                "gold": 0,
-                "stone": 0,
-                "time": 2,
-                "popcap": 0,
-                "total": 0
-              }
-            }
-          ],
-          "id": "kirkman-3"
+            "speed": 1.125
+          }
         }
-      }
+      ],
+      "shared": {}
     },
     {
       "id": "pikeman",
@@ -65012,7 +64676,8 @@
         "military",
         "musket_anim",
         "ranged",
-        "ranged_infantry"
+        "ranged_infantry",
+        "tacksman_sco"
       ],
       "minAge": 4,
       "icon": "https://data.aoe4world.com/images/units/tacksman-4.png",
@@ -65043,7 +64708,8 @@
             "military",
             "musket_anim",
             "ranged",
-            "ranged_infantry"
+            "ranged_infantry",
+            "tacksman_sco"
           ],
           "displayClasses": [
             "Medium Gunpowder Infantry",
@@ -65309,12 +64975,10 @@
       "classes": [
         "annihilation_condition",
         "carrier",
-        "find_non_siege_land_military",
         "formational",
         "human",
         "ikko_ikki_jpn",
         "infantry",
-        "land_military",
         "melee",
         "melee_infantry",
         "military",
@@ -65342,12 +65006,10 @@
           "classes": [
             "annihilation_condition",
             "carrier",
-            "find_non_siege_land_military",
             "formational",
             "human",
             "ikko_ikki_jpn",
             "infantry",
-            "land_military",
             "melee",
             "melee_infantry",
             "military",
@@ -65367,7 +65029,7 @@
             "gold": 100,
             "total": 200,
             "popcap": 1,
-            "time": 35
+            "time": 25
           },
           "producedBy": [
             "buddhist-temple",
@@ -68173,7 +67835,7 @@
         "stone": 0,
         "gold": 350,
         "total": 600,
-        "popcap": 4,
+        "popcap": 3,
         "time": 40
       },
       "producedBy": [
@@ -68218,7 +67880,7 @@
                     ]
                   },
                   "effect": "change",
-                  "value": 13,
+                  "value": 15,
                   "type": "passive"
                 },
                 {
@@ -68253,7 +67915,7 @@
           "armor": [
             {
               "type": "melee",
-              "value": 2
+              "value": 4
             },
             {
               "type": "ranged",
@@ -68290,7 +67952,7 @@
                     ]
                   },
                   "effect": "change",
-                  "value": 15,
+                  "value": 17,
                   "type": "passive"
                 },
                 {
@@ -68325,7 +67987,7 @@
           "armor": [
             {
               "type": "melee",
-              "value": 3
+              "value": 5
             },
             {
               "type": "ranged",
@@ -68390,11 +68052,11 @@
       "baseId": "healer-elephant",
       "age": 2,
       "costs": {
-        "food": 150,
+        "food": 120,
         "wood": 0,
         "stone": 0,
         "gold": 220,
-        "total": 370,
+        "total": 340,
         "popcap": 3,
         "time": 40
       },
@@ -68419,13 +68081,13 @@
         {
           "venue": "dome-of-the-faith",
           "costs": {
-            "food": 150,
+            "food": 120,
             "wood": 0,
             "gold": 155,
             "stone": 0,
             "time": 40,
             "popcap": 3,
-            "total": 305
+            "total": 275
           }
         }
       ],
@@ -68488,6 +68150,7 @@
           "name": "Elite Healer Elephant",
           "age": 4,
           "icon": "https://data.aoe4world.com/images/units/healer-elephant-4.png",
+          "hitpoints": 500,
           "weapons": [
             {
               "id": "tusks",
@@ -68531,11 +68194,11 @@
           "armor": [
             {
               "type": "melee",
-              "value": 3
+              "value": 5
             },
             {
               "type": "ranged",
-              "value": 1
+              "value": 4
             }
           ],
           "id": "healer-elephant-4"
@@ -68611,7 +68274,7 @@
       "producedBy": [
         "stable"
       ],
-      "hitpoints": 235,
+      "hitpoints": 225,
       "sight": {
         "inner_height": 10,
         "inner_radius": 12,
@@ -68632,7 +68295,7 @@
               "id": "tusks",
               "name": "Tusks",
               "type": "melee",
-              "damage": 18,
+              "damage": 16,
               "speed": 2.375,
               "range": {
                 "min": 0,
@@ -68649,7 +68312,7 @@
                     ]
                   },
                   "effect": "change",
-                  "value": 18,
+                  "value": 16,
                   "type": "passive"
                 },
                 {
@@ -68662,7 +68325,7 @@
                     ]
                   },
                   "effect": "change",
-                  "value": 18,
+                  "value": 16,
                   "type": "passive"
                 }
               ],
@@ -68692,13 +68355,13 @@
           "name": "Veteran Raider Elephant",
           "age": 3,
           "icon": "https://data.aoe4world.com/images/units/raider-elephant-3.png",
-          "hitpoints": 285,
+          "hitpoints": 275,
           "weapons": [
             {
               "id": "tusks",
               "name": "Tusks",
               "type": "melee",
-              "damage": 23,
+              "damage": 21,
               "speed": 2.375,
               "range": {
                 "min": 0,
@@ -68715,7 +68378,7 @@
                     ]
                   },
                   "effect": "change",
-                  "value": 23,
+                  "value": 21,
                   "type": "passive"
                 },
                 {
@@ -68728,7 +68391,7 @@
                     ]
                   },
                   "effect": "change",
-                  "value": 23,
+                  "value": 21,
                   "type": "passive"
                 }
               ],
@@ -68762,13 +68425,13 @@
           "name": "Elite Raider Elephant",
           "age": 4,
           "icon": "https://data.aoe4world.com/images/units/raider-elephant-4.png",
-          "hitpoints": 410,
+          "hitpoints": 380,
           "weapons": [
             {
               "id": "tusks",
               "name": "Tusks",
               "type": "melee",
-              "damage": 28,
+              "damage": 26,
               "speed": 2.375,
               "range": {
                 "min": 0,
@@ -68785,7 +68448,7 @@
                     ]
                   },
                   "effect": "change",
-                  "value": 28,
+                  "value": 26,
                   "type": "passive"
                 },
                 {
@@ -68798,7 +68461,7 @@
                     ]
                   },
                   "effect": "change",
-                  "value": 28,
+                  "value": 26,
                   "type": "passive"
                 }
               ],
@@ -68852,18 +68515,18 @@
         "resource_drop_off",
         "worker_elephant"
       ],
-      "minAge": 2,
+      "minAge": 1,
       "icon": "https://data.aoe4world.com/images/units/worker-elephant-2.png",
       "description": "Hardworking support Elephant.\n+ Universal resource drop-off\n+ Bonus to all resources dropped off\n+ Requires no Population - maximum 20\n- Slow movement speed",
       "variations": [
         {
-          "id": "worker-elephant-2",
+          "id": "worker-elephant-1",
           "baseId": "worker-elephant",
           "type": "unit",
           "name": "Worker Elephant",
           "pbgid": 9001124,
           "attribName": "unit_worker_elephant_2_sul_ha_tug",
-          "age": 2,
+          "age": 1,
           "civs": [
             "tug"
           ],
@@ -69370,8 +69033,8 @@
       "baseId": "bondi",
       "age": 1,
       "costs": {
-        "food": 75,
-        "wood": 25,
+        "food": 85,
+        "wood": 15,
         "stone": 0,
         "gold": 0,
         "total": 100,
@@ -70320,7 +69983,7 @@
           "armor": [
             {
               "type": "melee",
-              "value": 4
+              "value": 3
             },
             {
               "type": "ranged",
@@ -70950,7 +70613,8 @@
         "land_military",
         "military",
         "ranged",
-        "ranged_infantry"
+        "ranged_infantry",
+        "shield_maiden_vik"
       ],
       "minAge": 2,
       "icon": "https://data.aoe4world.com/images/units/shield-maiden-2.png",
@@ -70981,7 +70645,8 @@
             "land_military",
             "military",
             "ranged",
-            "ranged_infantry"
+            "ranged_infantry",
+            "shield_maiden_vik"
           ],
           "displayClasses": [
             "Heavy Ranged Infantry"
@@ -71034,7 +70699,7 @@
             },
             {
               "type": "ranged",
-              "value": 2
+              "value": 3
             }
           ],
           "sight": {
@@ -71911,12 +71576,10 @@
       "classes": [
         "annihilation_condition",
         "carrier",
-        "find_non_siege_land_military",
         "formational",
         "human",
         "included_by_military_hotkeys",
         "infantry",
-        "land_military",
         "melee_infantry",
         "military",
         "monk",
@@ -71945,12 +71608,10 @@
           "classes": [
             "annihilation_condition",
             "carrier",
-            "find_non_siege_land_military",
             "formational",
             "human",
             "included_by_military_hotkeys",
             "infantry",
-            "land_military",
             "melee_infantry",
             "military",
             "monk",

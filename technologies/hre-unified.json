@@ -303,7 +303,7 @@
       ],
       "minAge": 3,
       "icon": "https://data.aoe4world.com/images/technologies/armored-hull-3.png",
-      "description": "Increases the health of all military ships by +20% and ranged armor by +1.",
+      "description": "Increases military ship health by +20% and ranged armor by +1.",
       "variations": [
         {
           "id": "armored-hull-3",
@@ -316,7 +316,7 @@
           "civs": [
             "hr"
           ],
-          "description": "Increases the health of all military ships by +20% and ranged armor by +1.",
+          "description": "Increases military ship health by +20% and ranged armor by +1.",
           "classes": [
             "abbasid_ha_01_upgrade",
             "abbasid_upgrade",
@@ -427,6 +427,7 @@
         "military_upgrade",
         "ottoman_upgrade",
         "scar_feudal_age_upgrade",
+        "scar_rogue_exclude",
         "scots_upgrade",
         "sultanate_ha_tug_upgrade",
         "sultinate_upgrade",
@@ -469,6 +470,7 @@
             "military_upgrade",
             "ottoman_upgrade",
             "scar_feudal_age_upgrade",
+            "scar_rogue_exclude",
             "scots_upgrade",
             "sultanate_ha_tug_upgrade",
             "sultinate_upgrade",
@@ -3414,6 +3416,81 @@
       ]
     },
     {
+      "id": "forlorn-hope",
+      "name": "Forlorn Hope",
+      "type": "technology",
+      "civs": [
+        "hr"
+      ],
+      "unique": true,
+      "displayClasses": [
+        "Military Technology"
+      ],
+      "classes": [
+        "hre_upgrade",
+        "military_upgrade",
+        "scar_castle_age_upgrade",
+        "scar_military_upgrade",
+        "scar_nontiered_upgrade"
+      ],
+      "minAge": 3,
+      "icon": "https://data.aoe4world.com/images/technologies/forlorn-hope-3.png",
+      "description": "Landsknechts become dauntless in the face of overwhelming odds. Area of effect radius increased by 25%.",
+      "variations": [
+        {
+          "id": "forlorn-hope-3",
+          "baseId": "forlorn-hope",
+          "type": "technology",
+          "name": "Forlorn Hope",
+          "pbgid": 9008833,
+          "attribName": "upgrade_forlorn_hope_hre",
+          "age": 3,
+          "civs": [
+            "hr"
+          ],
+          "description": "Landsknechts become dauntless in the face of overwhelming odds. Area of effect radius increased by 25%.",
+          "classes": [
+            "hre_upgrade",
+            "military_upgrade",
+            "scar_castle_age_upgrade",
+            "scar_military_upgrade",
+            "scar_nontiered_upgrade"
+          ],
+          "displayClasses": [
+            "Military Technology"
+          ],
+          "unique": true,
+          "costs": {
+            "food": 150,
+            "wood": 0,
+            "stone": 0,
+            "gold": 350,
+            "total": 500,
+            "popcap": 0,
+            "time": 45
+          },
+          "producedBy": [
+            "barracks",
+            "burgrave-palace"
+          ],
+          "icon": "https://data.aoe4world.com/images/technologies/forlorn-hope-3.png",
+          "effects": [
+            {
+              "property": "areaOfEffect",
+              "select": {
+                "id": [
+                  "landsknecht"
+                ]
+              },
+              "effect": "multiply",
+              "value": 1.25,
+              "type": "passive"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "fortify-outpost",
       "name": "Fortify Outpost",
       "type": "technology",
@@ -4489,7 +4566,7 @@
       ],
       "minAge": 3,
       "icon": "https://data.aoe4world.com/images/technologies/inspired-warriors-3.png",
-      "description": "Prelates increase their move speed by 10% and can inspire groups of military units, improving their armor by +1, and damage by +10%.",
+      "description": "Prelates increase their move speed by 10%.\nMilitary units can now be inspired by Prelates and religious buildings, improving their armor by +1, and damage by +10%.",
       "variations": [
         {
           "id": "inspired-warriors-3",
@@ -4502,7 +4579,7 @@
           "civs": [
             "hr"
           ],
-          "description": "Prelates increase their move speed by 10% and can inspire groups of military units, improving their armor by +1, and damage by +10%.",
+          "description": "Prelates increase their move speed by 10%.\nMilitary units can now be inspired by Prelates and religious buildings, improving their armor by +1, and damage by +10%.",
           "classes": [
             "hre_ha_01_upgrade",
             "hre_upgrade",
@@ -6443,7 +6520,7 @@
       ],
       "minAge": 4,
       "icon": "https://data.aoe4world.com/images/technologies/shipwrights-4.png",
-      "description": "Increases the health of all military ships by +20% and ranged armor by +1.",
+      "description": "Increases military ship health by +20% and ranged armor by +1.",
       "variations": [
         {
           "id": "shipwrights-4",
@@ -6456,7 +6533,7 @@
           "civs": [
             "hr"
           ],
-          "description": "Increases the health of all military ships by +20% and ranged armor by +1.",
+          "description": "Increases military ship health by +20% and ranged armor by +1.",
           "classes": [
             "abbasid_ha_01_upgrade",
             "abbasid_upgrade",

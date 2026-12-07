@@ -1908,7 +1908,12 @@ export const abilityModifiers: Record<string, EffectsFactory> = {
   "ability-extra-materials": placeholderAbility(
     "Towers and Keeps repair nearby walls and gates for +{1} health per second.",
     { id: ["outpost", "stone-wall-tower"] }
-  )
+  ),
+
+  "ability-field-repair-site": placeholderAbility(
+    "Create a Field Repair Site to heal siege engines for {1} health every {2} seconds.",
+    { id: ["worker-elephant"], class: [["siege"]] }
+  ),
 };
 
 export const technologyModifiers: Record<string, EffectsFactory> = {
@@ -6011,6 +6016,168 @@ export const technologyModifiers: Record<string, EffectsFactory> = {
   "nehan": placeholderAbility(
     "",
     { id: ["buddhist-monk"] }
+  ),
+
+  "woven-baskets": standardAbility(
+    "Villagers resource gather rate increased by {1}%. Bonus resources dropped off at Worker Elephants, Town Centers, and Docks increased by {2}%.",
+    ([i]) => [
+      {
+        property: "foodGatherRate",
+        select: { id: ["villager"] },
+        effect: "multiply",
+        value: increaseByPercent(1, i),
+        type: "passive",
+      },
+      {
+        property: "huntGatherRate",
+        select: { id: ["villager"] },
+        effect: "multiply",
+        value: increaseByPercent(1, i),
+        type: "passive",
+      },
+      {
+        property: "goldGatherRate",
+        select: { id: ["villager"] },
+        effect: "multiply",
+        value: increaseByPercent(1, i),
+        type: "passive",
+      },
+      {
+        property: "stoneGatherRate",
+        select: { id: ["villager"] },
+        effect: "multiply",
+        value: increaseByPercent(1, i),
+        type: "passive",
+      },
+      {
+        property: "woodGatherRate",
+        select: { id: ["villager"] },
+        effect: "multiply",
+        value: increaseByPercent(1, i),
+        type: "passive",
+      },
+      {
+        property: "unknown",
+        select: { id: ["worker-elephant", "town-center", "capital-town-center", "dock"] },
+        effect: "change",
+        value: 0,
+        type: "passive",
+      },
+    ]
+  ),
+
+  "carrying-frame": standardAbility(
+    "Villagers resource gather rate increased by {1}%. Bonus resources dropped off at Worker Elephants, Town Centers, and Docks increased by {2}%.",
+    ([i]) => [
+      {
+        property: "foodGatherRate",
+        select: { id: ["villager"] },
+        effect: "multiply",
+        value: increaseByPercent(1, i),
+        type: "passive",
+      },
+      {
+        property: "huntGatherRate",
+        select: { id: ["villager"] },
+        effect: "multiply",
+        value: increaseByPercent(1, i),
+        type: "passive",
+      },
+      {
+        property: "goldGatherRate",
+        select: { id: ["villager"] },
+        effect: "multiply",
+        value: increaseByPercent(1, i),
+        type: "passive",
+      },
+      {
+        property: "stoneGatherRate",
+        select: { id: ["villager"] },
+        effect: "multiply",
+        value: increaseByPercent(1, i),
+        type: "passive",
+      },
+      {
+        property: "woodGatherRate",
+        select: { id: ["villager"] },
+        effect: "multiply",
+        value: increaseByPercent(1, i),
+        type: "passive",
+      },
+      {
+        property: "unknown",
+        select: { id: ["worker-elephant", "town-center", "capital-town-center", "dock"] },
+        effect: "change",
+        value: 0,
+        type: "passive",
+      },
+    ]
+  ),
+
+  "elephant-harness": standardAbility(
+    "Villagers resource gather rate increased by {1}%. Bonus resources dropped off at Worker Elephants, Town Centers, and Docks increased by {2}%.",
+    ([i]) => [
+      {
+        property: "foodGatherRate",
+        select: { id: ["villager"] },
+        effect: "multiply",
+        value: increaseByPercent(1, i),
+        type: "passive",
+      },
+      {
+        property: "huntGatherRate",
+        select: { id: ["villager"] },
+        effect: "multiply",
+        value: increaseByPercent(1, i),
+        type: "passive",
+      },
+      {
+        property: "goldGatherRate",
+        select: { id: ["villager"] },
+        effect: "multiply",
+        value: increaseByPercent(1, i),
+        type: "passive",
+      },
+      {
+        property: "stoneGatherRate",
+        select: { id: ["villager"] },
+        effect: "multiply",
+        value: increaseByPercent(1, i),
+        type: "passive",
+      },
+      {
+        property: "woodGatherRate",
+        select: { id: ["villager"] },
+        effect: "multiply",
+        value: increaseByPercent(1, i),
+        type: "passive",
+      },
+      {
+        property: "unknown",
+        select: { id: ["worker-elephant", "town-center", "capital-town-center", "dock"] },
+        effect: "change",
+        value: 0,
+        type: "passive",
+      },
+    ]
+  ),
+
+  "field-repair-site": placeholderAbility(
+    "Worker Elephants carry supplies used for creating a siege engine repair site, healing nearby siege engines for {1} health every {2} seconds.",
+    { id: ["worker-elephant"], class: [["siege"]] }
+  ),
+
+  "forlorn-hope": standardAbility(
+    "Landsknechts become dauntless in the face of overwhelming odds. Area of effect radius increased by {1}%.",
+    ([i]) => [
+      {
+        property: "areaOfEffect",
+        select: { id: ["landsknecht"] },
+        effect: "multiply",
+        value: increaseByPercent(1, i),
+        type: "passive",
+      },
+    ]
   ),
 
 };

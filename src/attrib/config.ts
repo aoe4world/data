@@ -223,6 +223,15 @@ export const hardcodedDiscovery = {
   sengoku: [
   ],
   tughlaq: [
+    "upgrade/races/sultanate_ha_tug/research/economy/upgrade_econ_resource_harvest_dropoff_2_sul_ha_tug",
+    "upgrade/races/sultanate_ha_tug/research/economy/upgrade_econ_resource_harvest_dropoff_3_sul_ha_tug",
+    "upgrade/races/sultanate_ha_tug/research/economy/upgrade_econ_resource_harvest_dropoff_4_sul_ha_tug",
+    "upgrade/races/sultanate_ha_tug/research/unit/upgrade_unit_town_center_wheelbarrow_1_sul_ha_tug",
+    "upgrade/races/sultanate_ha_tug/research/upgrade_scout_forester_sul_ha_tug",
+    "upgrade/races/sultanate_ha_tug/research/economy/upgrade_econ_villager_hunting_gear_1_sul_ha_tug",
+    "upgrade/races/sultanate_ha_tug/research/economy/upgrade_econ_resource_wood_fell_rate_1_sul_ha_tug",
+    "upgrade/races/sultanate_ha_tug/research/upgrade_siege_supplies_sul_ha_tug",
+    "abilities/timed_abilities/sultanate_ha_tug/siege_supplies_sul_ha_tug",
   ],
   goldenhorde: [
   ],
@@ -414,7 +423,12 @@ export const ignoreForNow: (string | ((file: string) => boolean))[] = [
   "pagoda_forest_spawn_jin",
   "unit_free_dummy_emissary_jin",
 
+  // Tughlaq Dynasty
+  "building_dummy_worker_elephant_sul_ha_tug",
+
   // Scots & Vikings
+  "abbey_of_the_isles_fx_control_sco",
+  "market_trader_resource_setting_fre",
   "three_loch_spawn_behavior_sco",
   "muster_hall_spawn_behavior_sco",
   "muster_hall_influence_sco",
@@ -429,6 +443,8 @@ export const ignoreForNow: (string | ((file: string) => boolean))[] = [
   "longhouse_influence_vik",
   "longhouse_boost_buff_vik",
   "unit_shield_maiden_konungr_vik",
+  "unit_shield_maiden_konungr_call_vik",
+  "cancel_call_shield_maidens_vik",
   "timed_abilities/vikings/longhouse",
   "longhouse_bee_skep_info_vik",
   "longhouse_farmstead_info_vik",

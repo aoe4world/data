@@ -2146,6 +2146,41 @@ workaround("Configure Scots Royal Summons at Three Loch Lookout", {
   },
 });
 
+workaround("Set Tughlaq Worker Elephant age to 1", {
+  ...overrideAge(["worker-elephant"], 1, ["tug"]),
+});
+
+workaround("Add Worker Elephant as producedBy for Tughlaq Worker Elephant technologies", {
+  predicate: (item) =>
+    item.type === "technology" &&
+    item.civs.includes("tug") &&
+    [
+      "upgrade_econ_resource_harvest_dropoff_2_sul_ha_tug",
+      "upgrade_econ_resource_harvest_dropoff_3_sul_ha_tug",
+      "upgrade_econ_resource_harvest_dropoff_4_sul_ha_tug",
+      "upgrade_unit_town_center_wheelbarrow_1_sul_ha_tug",
+      "upgrade_scout_forester_sul_ha_tug",
+      "upgrade_econ_villager_hunting_gear_1_sul_ha_tug",
+      "upgrade_econ_resource_wood_fell_rate_1_sul_ha_tug",
+      "upgrade_siege_supplies_sul_ha_tug",
+    ].includes(item.attribName!),
+  mutator: (item) => {
+    item.producedBy = ["worker-elephant"];
+  },
+});
+
+workaround("Configure Tughlaq Field Repair Site ability", {
+  predicate: (item) => item.type === "ability" && item.attribName === "siege_supplies_sul_ha_tug",
+  mutator: (item) => {
+    const ability = item as Ability;
+    ability.age = 4;
+    ability.id = `${ability.baseId}-4`;
+    ability.producedBy = ["worker-elephant"];
+    ability.activatedOn = ["units/worker-elephant"];
+    ability.unlockedBy = ["technologies/field-repair-site"];
+  },
+});
+
 export type WorkaroundContext = {
   parent?: Item;
   getItem?: (query: string) => Item | undefined;
