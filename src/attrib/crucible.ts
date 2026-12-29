@@ -140,7 +140,7 @@ async function extractPerks(context: RunContext | undefined, tp: any): Promise<C
       let actionPbgid = 0;
       let effect = "";
       if (actionPbgName && actionPbgMap) {
-        const actionFile = path.join(ATTRIB_FOLDER, actionPbgMap, pbgName, `${actionPbgName}.json`);
+        const actionFile = path.join(ATTRIB_FOLDER, actionPbgMap.replace(/\\/g, "/"), pbgName, `${actionPbgName}.json`);
         if (existsSync(actionFile)) {
           const aJson = JSON.parse(await fs.readFile(actionFile, "utf8"));
           actionPbgid = aJson.data[0].value.find((v: any) => v.key === "pbgid")?.value ?? 0;

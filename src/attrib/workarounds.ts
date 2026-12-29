@@ -1679,11 +1679,11 @@ workaround("Fixup Byzantines Mangudai icon", {
 });
 
 workaround("Fixup Malian Scout icon", {
-  ...overrideCivUniqueIcon((item) => item.type === "unit" && item.baseId === "scout" && !item.icon_src.includes("\\common\\")),
+  ...overrideCivUniqueIcon((item) => item.type === "unit" && item.baseId === "scout" && !/[\\/]common[\\/]/.test(item.icon_src)),
 });
 
 workaround("Fixup Villager icon", {
-  ...overrideCivUniqueIcon((item) => item.type === "unit" && item.baseId === "villager" && !item.icon_src.includes("\\common\\")),
+  ...overrideCivUniqueIcon((item) => item.type === "unit" && item.baseId === "villager" && !/[\\/]common[\\/]/.test(item.icon_src)),
 });
 
 const scotHighlandPassives: Record<string, { age: 1 | 2 | 3 | 4; landmark: string; ageStringId: number; descId: number }> = {
