@@ -1493,6 +1493,13 @@ workaround("Add Lumber Camp technologies to Japanese Kura Storehouse", {
   },
 });
 
+workaround("Add producedBy to age 3 and 4 Daimyo, since they upgrade in place from the age 2 unit", {
+  predicate: (item) => item.type === "unit" && item.age > 2 && item.baseId === "daimyo",
+  mutator: (item) => {
+    item.producedBy = ["hojo-clan-daimyo-estate", "oda-clan-daimyo-estate", "takeda-clan-daimyo-estate"];
+  },
+});
+
 workaround("Add bannerman requirements", {
   predicate: (item) => item.type === "ability" && item.baseId.includes("bannerman-aura"),
   mutator: (item) => {

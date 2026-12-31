@@ -221,6 +221,9 @@ export const hardcodedDiscovery = {
   templar: [
   ],
   sengoku: [
+    // estates only list the age 2 daimyo, which then upgrades in place on age up
+    "sbps/races/japanese_ha_sen/unit_daimyo_3_jpn_ha_sen",
+    "sbps/races/japanese_ha_sen/unit_daimyo_4_jpn_ha_sen",
   ],
   tughlaq: [
     "upgrade/races/sultanate_ha_tug/research/economy/upgrade_econ_resource_harvest_dropoff_2_sul_ha_tug",
