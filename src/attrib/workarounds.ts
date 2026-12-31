@@ -1378,6 +1378,34 @@ workaround("Deduplicating unit weapons with the same name, keeping the first", {
   },
 });
 
+workaround("Modify Lord of Lancaster scaling to be more descriptive", {
+  predicate: (item) => item.attribName?.startsWith("upgrade_abbey_lord_") || false,
+  mutator: (item) => {
+    const isCastle = item.attribName?.includes("_castle");
+    const age = isCastle ? 3 : 4;
+    const ageId = isCastle ? 11181808 : 11181809;
+    const base: Partial<Item> = {
+      id: `upgrade-lord-of-lancaster-${age}`,
+      baseId: `upgrade-lord-of-lancaster-${age}`,
+      age,
+      classes: [
+        "lancaster_upgrade",
+        "military_upgrade",
+        isCastle ? "scar_castle_age_upgrade" : "scar_imperial_age_upgrade",
+        "scar_tiered_upgrade",
+        "scar_unit_upgrade",
+      ],
+      icon: "units/lord-of-lancaster-2.png",
+    };
+    Object.assign(item, base);
+    item.displayClasses = [];
+    addDisplayClass(item, "Lord of Lancaster Scaling Technology");
+    setLocalized(item, "name", { key: "unit_age_name", args: [11265850, ageId] });
+    setLocalized(item, "description", { key: "unit_age_buff_desc", args: [11265850, ageId] });
+    (item as Technology).effects?.forEach((e) => (e.select = { id: ["lord-of-lancaster"], class: [] }));
+  },
+});
+
 workaround("Modify King scaling to be more descriptive", {
   predicate: (item) => item.attribName?.startsWith("upgrade_abbey_king_") || false,
   mutator: (item) => {
