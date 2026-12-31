@@ -904,6 +904,17 @@ workaround("Set Structural Reinforcement requirements", {
   },
 });
 
+workaround("Make Bedouin Swordsman available from Feudal Age", {
+  ...overrideAge(["bedouin-swordsman"], 2, ["ay"]),
+});
+
+workaround("Set Bedouin units costs to the Feudal Trade Wing price of 150 gold for 2 units", {
+  predicate: (item) => item.type === "unit" && ["bedouin-swordsman", "bedouin-skirmisher"].includes(item.baseId),
+  mutator: (item) => {
+    item.costs = { ...item.costs, food: 0, gold: 75, total: 75 };
+  },
+});
+
 workaround("Set Bedouin units requirements", {
   predicate: (item) => item.type === "unit" && ["bedouin-swordsman", "bedouin-skirmisher"].includes(item.baseId),
   mutator: (item) => {
