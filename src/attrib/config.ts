@@ -82,6 +82,8 @@ export const hardcodedDiscovery = {
     "abilities/always_on_abilities/abbasid_ha_01/camel_knight_charge_damage",
     "sbps/races/abbasid_ha_01/unit_javelin_2_abb_ha_01", // Bedouin Skirmisher
     "sbps/races/abbasid_ha_01/unit_pirate_abb_ha_01", // Bedouin Swordsman
+    "upgrade/races/abbasid_ha_01/units/upgrade_desert_units_3", // hidden age scaling for both Bedouin units
+    "upgrade/races/abbasid_ha_01/units/upgrade_desert_units_4",
 
     "abilities/toggle_abilities/mangonel_swap_to_incendiary_weapon",
     "abilities/toggle_abilities/mangonel_swap_to_kinetic_weapon",
