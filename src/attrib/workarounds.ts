@@ -1501,6 +1501,18 @@ workaround("Add bannerman requirements", {
   },
 });
 
+const bannermanProducers: Record<string, string[]> = {
+  "katana-bannerman": ["barracks"],
+  "yumi-bannerman": ["archery-range"],
+  "uma-bannerman": ["stable"],
+};
+workaround("Add producedBy to age 3 and 4 Bannermen, since they upgrade in place from the age 2 unit", {
+  predicate: (item) => item.type === "unit" && item.age > 2 && item.baseId in bannermanProducers,
+  mutator: (item) => {
+    item.producedBy = [...bannermanProducers[item.baseId]];
+  },
+});
+
 workaround("Add Kabura-ya requirements", {
   predicate: (item) => item.type === "ability" && item.baseId.includes("kabura-ya"),
   mutator: (item) => {

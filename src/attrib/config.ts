@@ -145,6 +145,14 @@ export const hardcodedDiscovery = {
     "abilities/modal_abilities/japanese/monk_shinto_deposit_sacred_object_jpn", //misses auto discovery;
     "abilities/modal_abilities/japanese/monk_debuff_target_jpn", //misses auto discovery;
 
+    // buildings only list the age 2 bannermen, which then upgrade in place on age up
+    "sbps/races/japanese/bannerman_samurai/unit_banner_samurai_melee_3_jpn",
+    "sbps/races/japanese/bannerman_samurai/unit_banner_samurai_melee_4_jpn",
+    "sbps/races/japanese/bannerman_samurai/unit_banner_samurai_range_3_jpn",
+    "sbps/races/japanese/bannerman_samurai/unit_banner_samurai_range_4_jpn",
+    "sbps/races/japanese/bannerman_samurai/unit_banner_samurai_cavalry_3_jpn",
+    "sbps/races/japanese/bannerman_samurai/unit_banner_samurai_cavalry_4_jpn",
+
     "upgrade/races/japanese/units/upgrade_unit_shinobi_3",
     "upgrade/races/japanese/units/upgrade_unit_shinobi_4",
   ],
