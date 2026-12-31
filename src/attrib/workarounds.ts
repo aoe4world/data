@@ -5,6 +5,7 @@ import { Ability, Building, Item, ItemType, Modifier, RecruitedUnit, Selector, T
 import { KHAGANTE_SPAWN_COUNTS } from "./config";
 import { setLocalized, copyLocalized, appendLocalized, transformLocalized, mutateLocalized, addDisplayClass, resolveOverride } from "./localize";
 import type { RunContext } from "./run";
+import { getTranslation } from "./translations";
 
 const workarounds = new Map<string, Override>();
 const NO_COSTS = { food: 0, wood: 0, stone: 0, gold: 0, vizier: undefined, oliveoil: undefined, silver: undefined, total: 0, time: 0, popcap: 0 };
@@ -1403,6 +1404,61 @@ workaround("Modify King scaling to be more descriptive", {
     setLocalized(item, "name", { key: "unit_age_name", args: [11159580, ageId] });
     setLocalized(item, "description", { key: "unit_age_buff_desc", args: [11159580, ageId] });
     (item as Technology).effects?.forEach((e) => (e.select = { id: ["king"], class: [] }));
+  },
+});
+
+workaround("Modify Bedouin scaling to be more descriptive", {
+  predicate: (item) => item.attribName?.startsWith("upgrade_desert_units_") || false,
+  mutator: async (item, { getItem, context }) => {
+    const isCastle = item.attribName?.endsWith("_3");
+    const age = isCastle ? 3 : 4;
+    const ageId = isCastle ? 11181808 : 11181809;
+    const base: Partial<Item> = {
+      id: `upgrade-bedouin-${age}`,
+      baseId: `upgrade-bedouin-${age}`,
+      age,
+      classes: [
+        "abbasid_ha_01_upgrade",
+        "military_upgrade",
+        isCastle ? "scar_castle_age_upgrade" : "scar_imperial_age_upgrade",
+        "scar_tiered_upgrade",
+        "scar_unit_upgrade",
+      ],
+      icon: "units/bedouin-swordsman-1.png",
+    };
+    Object.assign(item, base);
+    item.displayClasses = [];
+    addDisplayClass(item, "Bedouin Scaling Technology");
+    // One upgrade covers both units, so fill in both localized names
+    const bothUnits = (text: string, locale: string) => text.replace("{units}", [11257443, 11257445].map((id) => getTranslation(id, [], locale)).join(" / "));
+    setLocalized(item, "name", { key: "unit_age_name", args: ["{units}", ageId] });
+    mutateLocalized(item, "name", bothUnits);
+    setLocalized(item, "description", { key: "unit_age_damage_buff_desc", args: ["{units}", ageId] });
+    mutateLocalized(item, "description", bothUnits);
+
+    // The generic float property parsing can't be used, health_max and full_modifier are multipliers here
+    const data: any = await context?.getData(`upgrade/${item.attribName!}`, context);
+    const values = Object.fromEntries((data?.upgrade_bag?.float_properties ?? []).map((p) => [p.id, p.value]));
+    for (const key of ["health_max", "melee_damage", "ranged_damage", "full_modifier"])
+      if (typeof values[key] !== "number") throw new Error(`Missing ${key} in ${item.attribName}`);
+    const swordsman = { id: ["bedouin-swordsman"] };
+    const skirmisher = { id: ["bedouin-skirmisher"] };
+
+    // full_modifier multiplies the unit's existing bonus damage each age, write it as the flat increase for this age
+    const bonusDamage = (select: { id: string[] }): Modifier => {
+      const modifier = (getItem?.(select.id[0]) as Unit | undefined)?.weapons[0]?.modifiers?.[0];
+      if (!modifier) throw new Error(`Missing bonus damage on ${select.id[0]}`);
+      const previous = modifier.value * Math.pow(values.full_modifier, age - 3);
+      const value = Math.round(previous * (values.full_modifier - 1) * 100) / 100;
+      return { property: modifier.property, select, target: modifier.target, effect: "change", value, type: "bonus" };
+    };
+    (item as Technology).effects = [
+      { property: "hitpoints", select: { id: [...swordsman.id, ...skirmisher.id] }, effect: "multiply", value: values.health_max, type: "passive" },
+      { property: "meleeAttack", select: swordsman, effect: "change", value: values.melee_damage, type: "passive" },
+      { property: "rangedAttack", select: skirmisher, effect: "change", value: values.ranged_damage, type: "passive" },
+      bonusDamage(swordsman),
+      bonusDamage(skirmisher),
+    ];
   },
 });
 
