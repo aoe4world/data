@@ -217,6 +217,8 @@ export const hardcodedDiscovery = {
     "sbps/races/lancaster/wynguard/unit_mounted_man_at_arm_2_lan", // only needed coz we don't handle dummy yet
     "sbps/races/lancaster/wynguard/unit_mounted_man_at_arm_3_lan", // only needed coz we don't handle dummy yet
     "sbps/races/lancaster/wynguard/unit_mounted_man_at_arm_4_lan", // only needed coz we don't handle dummy yet
+    "upgrade/races/lancaster/unittier/upgrade_abbey_lord_castle", // hidden age scaling for Lord of Lancaster
+    "upgrade/races/lancaster/unittier/upgrade_abbey_lord_imp",
   ],
   templar: [
   ],
